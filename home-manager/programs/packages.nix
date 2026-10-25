@@ -68,7 +68,8 @@
     ghgrab
     godot
     goldendict-ng
-    graphite
+    inputs.graphite.packages."${pkgs.stdenv.hostPlatform.system}".default
+    # graphite
     groff
     gurk-rs
 

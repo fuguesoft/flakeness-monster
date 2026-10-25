@@ -216,35 +216,44 @@
       "steam-tui"
     ];
 
-  nix.settings = {
-    substituters = [
-      # "https://graphite.cachix.org"
-      "https://nix-community.cachix.org"
+  nix = {
 
-      # Affinity on Linux
-      # "https://cache.garnix.io"
-    ];
-    trusted-public-keys = [
-      # "graphite.cachix.org-1:B7Il1yMpkquN/dXM+5GRmz+4Xmu2aaCS1GcWNfFhsOo="
-      "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+    gc = {
+      automatic = true;
+      dates = "weekly";
+      options = "--delete-older-than 15d";
+    };
 
-      # Affinity on Linux
-      # "cache.garnix.io:CTFPyKSLcx5RMJKfLo5EEPUObbA78b0YQ2DTCJXqr9g="
-    ];
+    settings = {
+      substituters = [
+        # "https://graphite.cachix.org"
+        "https://nix-community.cachix.org"
 
-    experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
-    allowed-users = [
-      "@wheel"
-      "fugue"
-    ];
-    trusted-users = [
-      "root"
-      "fugue"
-      "@wheel"
-    ];
+        # Affinity on Linux
+        # "https://cache.garnix.io"
+      ];
+      trusted-public-keys = [
+        # "graphite.cachix.org-1:B7Il1yMpkquN/dXM+5GRmz+4Xmu2aaCS1GcWNfFhsOo="
+        "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+
+        # Affinity on Linux
+        # "cache.garnix.io:CTFPyKSLcx5RMJKfLo5EEPUObbA78b0YQ2DTCJXqr9g="
+      ];
+
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
+      allowed-users = [
+        "@wheel"
+        "fugue"
+      ];
+      trusted-users = [
+        "root"
+        "fugue"
+        "@wheel"
+      ];
+    };
   };
 
   # FLAKE USAGE for ???

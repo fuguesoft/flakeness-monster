@@ -14,6 +14,7 @@
     # [Shift+][Ctrl+][Alt+][Meta+]<key> [{<section>}] <command> ( ; <command> )*
 
     bindings = {
+      # check valid inputs with `mpv --idle --input-test`
       "'" = "script-binding commands/open";
       "y" = "nonscalable script-binding uosc/copy-to-clipboard";
       "p" = "nonscalable script-binding uosc/paste";
@@ -51,6 +52,7 @@
       "m" = "no-osd cycle mute; nonscalable script-binding uosc/flash-volume";
       "0" = "no-osd add volume 2; nonscalable script-binding uosc/flash-volume";
       "9" = "no-osd add volume -2; nonscalable script-binding uosc/flash-volume";
+      "=" = "no-osd set volume 100; nonscalable script-binding uosc/flash-volume;";
     };
 
     scriptOpts = {
@@ -86,6 +88,11 @@
 
       # Force highest quality 1080p video + best audio
       ytdl-format = "bestvideo[vcodec^=avc1][height<=1080]+bestaudio/best";
+
+      # keep-open = "yes";
+      # input-ipc-server = "/tmp/mpv-socket";
+      force-window = "yes";
+      save-watch-history = "yes";
 
     };
 
