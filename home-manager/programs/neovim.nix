@@ -52,8 +52,10 @@
       pyright
       rust-analyzer
       stylua
+      tinymist
       tree-sitter
       typescript-language-server
+      websocat
       yaml-language-server
       # rnix-lsp
     ];

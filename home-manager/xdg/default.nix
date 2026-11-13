@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 {
 
   xdg.portal = {
@@ -56,23 +56,24 @@
       '';
     };
 
-    "xdg-deskop-portal-wlr/$XDG_CURRENT_DESKTOP" = {
-      force = true;
-      executable = true;
-      text = ''
-        [screencast]
-        name=eDP-1
-        max_fps=30
-        exec_before=dunstctl set-paused true
-        exec_after=dunstctl set-paused false
-        chooser_type=simple
-        chooser_cmd="${pkgs.fuzzel}/bin/fuzzel -p 'Monitor: %o'"
-      '';
-    };
+    # "xdg-deskop-portal-wlr/$XDG_CURRENT_DESKTOP" = {
+    #   force = true;
+    #   executable = true;
+    #   text = ''
+    #     [screencast]
+    #     name=eDP-1
+    #     max_fps=30
+    #     exec_before=dunstctl set-paused true
+    #     exec_after=dunstctl set-paused false
+    #     chooser_type=simple
+    #     chooser_cmd="${pkgs.fuzzel}/bin/fuzzel -p 'Monitor: %o'"
+    #   '';
+    # };
 
   };
 
   xdg.desktopEntries = {
+
     mvi = {
       name = "mvi";
       genericName = "Photo Viewer";
@@ -82,6 +83,15 @@
         "Utility"
       ];
       mimeType = [ "image/*" ];
+    };
+
+    mpv = {
+      name = "mpv Media Player";
+      # tryExec = "mpv-proc.sh";
+      terminal = false;
+      icon = "mpv";
+      exec = "mpv-proc -- %U";
+      # exec = "mpv-proc.sh --player-operation-mode=pseudo-gui -- %U";
     };
 
     # nsxiv-gallery = {

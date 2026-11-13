@@ -91,7 +91,7 @@
 
       # keep-open = "yes";
       # input-ipc-server = "/tmp/mpv-socket";
-      force-window = "yes";
+      # force-window = "yes";
       save-watch-history = "yes";
 
     };

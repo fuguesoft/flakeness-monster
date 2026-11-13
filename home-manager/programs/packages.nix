@@ -34,7 +34,7 @@
     calcurse
     inputs.canban.packages."${pkgs.stdenv.hostPlatform.system}".default
     cmatrix
-    inputs.concord.packages."${pkgs.stdenv.hostPlatform.system}".default
+    # inputs.concord.packages."${pkgs.stdenv.hostPlatform.system}".default
     cpufetch
 
     # D
@@ -68,7 +68,7 @@
     ghgrab
     godot
     goldendict-ng
-    inputs.graphite.packages."${pkgs.stdenv.hostPlatform.system}".default
+    # inputs.graphite.packages."${pkgs.stdenv.hostPlatform.system}".default
     # graphite
     groff
     gurk-rs
@@ -112,9 +112,10 @@
     # mdbook-man
     # milkytracker
     musescore
+    mutt
 
     # N
-    neomutt
+    # neomutt
     nethack
     nom
     nsxiv

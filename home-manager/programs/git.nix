@@ -28,6 +28,7 @@
       doNotTrack = true;
       git_protocol = "ssh";
       color_labels = "enabled";
+      # don't know what these do...
       # accessible_colors = "enabled";
       # accessible_prompter = "enabled";
       # prefer_editor_prompt = "enabled";

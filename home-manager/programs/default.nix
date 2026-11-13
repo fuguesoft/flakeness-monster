@@ -13,7 +13,8 @@
     ./git.nix
     ./gtk.nix
     ./mpv.nix
-    ./neomutt.nix
+    # neomutt got slopified
+    # ./neomutt.nix
     ./neovim.nix
     ./obs.nix
     ./packages.nix

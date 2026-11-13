@@ -59,6 +59,7 @@
           "http://twitch.tv"
           "http://udemy.com"
           "http://q2a.vifm.info"
+          "http://vimjoyer.com"
           "http://yagpdb.xyz"
           "http://youtube.com"
           "https://ableton.com"
@@ -78,6 +79,7 @@
           "https://twitch.tv"
           "https://udemy.com"
           "https://q2a.vifm.info"
+          "https://vimjoyer.com"
           "https://yagpdb.xyz"
           "https://youtube.com"
         ];

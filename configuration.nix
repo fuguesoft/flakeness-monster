@@ -226,13 +226,14 @@
 
     settings = {
       substituters = [
-        # "https://graphite.cachix.org"
+        "https://graphite.cachix.org"
         "https://nix-community.cachix.org"
 
         # Affinity on Linux
         # "https://cache.garnix.io"
       ];
       trusted-public-keys = [
+        # "graphite.cachix.org-1:1rz4g4znpzjwh1xymhjpm42vipw92pr73vdgl6xs1hycac8kf2n9"
         # "graphite.cachix.org-1:B7Il1yMpkquN/dXM+5GRmz+4Xmu2aaCS1GcWNfFhsOo="
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
 
