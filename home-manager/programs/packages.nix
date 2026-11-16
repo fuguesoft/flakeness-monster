@@ -49,6 +49,7 @@
     # E
     # enola
     espanso
+    extract_url
 
     # F
     f3
@@ -66,6 +67,8 @@
     # G
     gh
     ghgrab
+    glab
+    glab-tui
     godot
     goldendict-ng
     # inputs.graphite.packages."${pkgs.stdenv.hostPlatform.system}".default

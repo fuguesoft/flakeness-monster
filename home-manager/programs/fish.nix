@@ -18,6 +18,8 @@
       end
 
       fish_vi_key_bindings
+      fj version
+      clear
 
       # "Native" !! and !$ from bash
 

@@ -40,6 +40,13 @@
         IdentityFile ~/.ssh/hub_ed25519_nix
         IdentitiesOnly yes
 
+      # work lab
+      Host work.gitlab.com work.freedesktop.org
+        HostName gitlab.com
+        User git
+        IdentityFile ~/.ssh/_lab_ed25519_work
+        IdentitiesOnly yes
+
       # Personal gitlab account
       Host gitlab.com freedesktop.org
         HostName gitlab.com

@@ -280,11 +280,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1791539020,
-        "narHash": "sha256-iRxGifv7+HcFW+edY07SKljeti3FggXq886hfoo7ssE=",
+        "lastModified": 1794569000,
+        "narHash": "sha256-82RfGRSwKMOHFt5d3jUOpTtqFLVbpgdx7vD0wyQVJ5A=",
         "owner": "ulyssa",
         "repo": "iamb",
-        "rev": "d059576965c57af8b476650d2cca862416095a49",
+        "rev": "9af28dd0f0723fb39139c5757d05f68c4378929d",
         "type": "github"
       },
       "original": {
