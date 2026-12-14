@@ -31,6 +31,7 @@
 
     # What's the syntax here for defining this?
     # Use `rec`
+    CARGO_HOME = "${XDG_DATA_HOME}/cargo";
     HISTFILE = "${XDG_STATE_HOME}\/bash/history";
     NIRIDOC = "${pkgs.niri.doc}/share/doc/niri/wiki";
     # getDoc is darwin only
@@ -46,6 +47,7 @@
     # ];
     PARALLEL_HOME = "${XDG_CONFIG_HOME}/parallel";
     PYTHON_HISTORY = "${XDG_STATE_HOME}\/python_history";
+    RUSTUP_HOME = "${XDG_DATA_HOME}/rustup";
     SUDO_ASKPASS = "${XDG_BIN_HOME}\/_askpass.sh";
     W3M_DIR = "${XDG_DATA_HOME}\/w3m";
     WINEPREFIX = "${XDG_DATA_HOME}/wine";

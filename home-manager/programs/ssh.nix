@@ -12,20 +12,22 @@
         IdentityFile ~/.ssh/znc_ed25519
         IdentitiesOnly yes
 
-      #homelab
+      # konohagakure
       Host konohagakure
-        Hostname 192.168.0.133
-        User fugue
-        IdentityFile ~/.ssh/change_ed25519
+        Hostname 192.168.0.130
+        Port 5454
+        User root
+        IdentityFile ~/.ssh/_anbu
         IdentitiesOnly yes
 
-      #homelab
-      Host change-me
-      # Hostname 192.168.1.111
-        User fugue
-        IdentityFile ~/.ssh/change_ed25519
+      Host hokagerock
+        Hostname 192.168.0.130
+        Port 5454
+        User shika
+        IdentityFile ~/.ssh/_konohagakure
         IdentitiesOnly yes
 
+      ## GIT
       # work hub
       Host work.github.com
         HostName github.com

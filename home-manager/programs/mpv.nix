@@ -108,17 +108,17 @@
 
   programs.yt-dlp = {
     enable = true;
-    # package = pkgs.yt-dlp.overrideAttrs (
-    #   final: prev: {
-    #     version = "yt-dlp-nightly-2026.08.17.073947";
-    #     src = pkgs.fetchFromGitHub {
-    #       owner = "yt-dlp";
-    #       repo = "yt-dlp";
-    #       rev = "f1896c57f5ba4b92741bb509790837d6838ec99e";
-    #       hash = "sha256-suCz+O7d6DT4ocU/et4gOfhePNaD8mrGEpbfKEOrjr4=";
-    #     };
-    #   }
-    # );
+    package = pkgs.yt-dlp.overrideAttrs (
+      final: prev: {
+        version = "yt-dlp 2026.10.26";
+        src = pkgs.fetchFromGitHub {
+          owner = "yt-dlp";
+          repo = "yt-dlp";
+          rev = "f264a6cbd1f630894da0f368df00f8aae50140e0";
+          hash = "sha256-0gX99Q45+1L4eH0YK0942DVTq5Wwscq3Qkj+N/EjHek=";
+        };
+      }
+    );
   };
 
 }

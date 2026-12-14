@@ -34,11 +34,11 @@
     calcurse
     inputs.canban.packages."${pkgs.stdenv.hostPlatform.system}".default
     cmatrix
-    # inputs.concord.packages."${pkgs.stdenv.hostPlatform.system}".default
+    inputs.concord.packages."${pkgs.stdenv.hostPlatform.system}".default
     cpufetch
 
     # D
-    dia
+    # dia
     ddgr
     dialog
     discordo

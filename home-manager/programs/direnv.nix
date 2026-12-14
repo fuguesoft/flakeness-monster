@@ -1,0 +1,9 @@
+{
+  # ...other config, other config...
+
+  programs.direnv = {
+    enable = true;
+    enableFishIntegration = true;
+    nix-direnv.enable = true;
+  };
+}

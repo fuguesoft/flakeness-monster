@@ -31,6 +31,7 @@
   '';
 
   hardware = {
+
     bluetooth = {
       enable = true;
       powerOnBoot = true;
@@ -43,13 +44,16 @@
         };
       };
     };
+
     graphics = {
       enable = true;
       enable32Bit = true;
     };
+
     xpadneo = {
       enable = true;
     };
+
   };
 
   # Set your time zone.
@@ -77,7 +81,7 @@
   networking = {
     firewall = {
       allowedTCPPorts = [
-        6697
+        6697 # what are these ports for?
         6667
       ];
       checkReversePath = false;
@@ -103,10 +107,16 @@
       ];
     };
   };
+  users.defaultUserShell = pkgs.fish;
+
+  # programs.direnv.enable = true;
 
   programs.droidcam.enable = true;
 
   programs.fish.enable = true;
+  programs.bash = {
+    enable = true;
+  };
   services.flatpak.enable = true;
   programs.foot.enable = true;
 
@@ -265,15 +275,18 @@
         "nix-command"
         "flakes"
       ];
+
       allowed-users = [
         "@wheel"
         "fugue"
       ];
+
       trusted-users = [
         "root"
         "fugue"
         "@wheel"
       ];
+
     };
   };
 
