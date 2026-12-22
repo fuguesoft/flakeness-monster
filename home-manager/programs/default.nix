@@ -18,7 +18,6 @@
     ./neovim.nix
     ./obs.nix
     ./packages.nix
-    ./ssh.nix
     ./styling.nix
     ./streamlink.nix
   ];

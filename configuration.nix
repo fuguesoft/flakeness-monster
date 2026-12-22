@@ -21,6 +21,7 @@
   boot.extraModulePackages = with config.boot.kernelPackages; [
     v4l2loopback
   ];
+
   boot.kernelModules = [
     "v4l2loopback"
     "snd-aloop"
@@ -131,6 +132,16 @@
   };
 
   # programs.ssh.startAgent = true;
+  programs.ssh.knownHosts = {
+    konohagakure = {
+      hostNames = [ "konohagakure" ];
+      publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMEOOm5+lo9QgtfL8AvB/vIgI6fy4YItBSlKHx2IzeWt don't tell danzo";
+      # hostNames = [ "hokagerock" ];
+      # publicKey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMeSJyG7ygaLG6lx5gJUZnmO+hiyYWFd3OgBT3pvQOtH shika@konohagakure";
+
+    };
+
+  };
 
   programs.steam = {
     enable = true;

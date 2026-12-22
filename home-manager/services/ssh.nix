@@ -16,6 +16,7 @@
       Host konohagakure
         Hostname 192.168.0.130
         Port 5454
+        # Port 22
         User root
         IdentityFile ~/.ssh/_anbu
         IdentitiesOnly yes
@@ -64,7 +65,7 @@
         IdentitiesOnly yes
 
       # Personal tsuki account
-      Host git.tsuki.games
+      Host tsuki
         Hostname git.tsuki.games
         User git
         IdentityFile ~/.ssh/_tsuki_ed25519

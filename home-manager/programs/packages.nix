@@ -149,7 +149,7 @@
     presenterm
     proton-vpn
     proton-vpn-cli
-    pureref
+    # pureref
 
     # Q
     qiv
@@ -182,10 +182,21 @@
     stremio-linux-shell # outdated qt-engine dependency
 
     # T
-    tagainijisho
+    # tagainijisho
     tcpdump
     teensy-loader-cli
-    tic-80 # requires insecure
+    # override to tic-80-CE
+    # (tic-80.overrideAttrs (
+    #   final: prev: {
+    #     src = fetchFromGitHub {
+    #       owner = "TIC-80-CE";
+    #       repo = "TIC-80-CE";
+    #       rev = "9b5159e5dba064d55c3963d15a59b7fe5a678733";
+    #       hash = "sha256-c/3m+h8PeXK9pXfQ6vcD0ChrXdPb+SEZXeVx7se7CkY=";
+    #     };
+    #
+    #   }
+    # ))
     # whole buncha tmux plugins
     tlrc
     tintin
